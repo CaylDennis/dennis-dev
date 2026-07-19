@@ -51,8 +51,8 @@ The contact form posts to `src/app/api/contact/route.js`, which sends the messag
    ```
 3. Fill in `.env.local`:
    ```
-   RESEND_API_KEY=re_Q9nvw99S_D5RFZTXqbsEtg84TWuwQjxW5
-   CONTACT_EMAIL=cayldennis@gmail.com
+   RESEND_API_KEY=re_your_api_key_here
+   CONTACT_EMAIL=you@example.com
    ```
 4. Restart `npm run dev` so the new env vars load.
 
