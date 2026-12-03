@@ -1,8 +1,8 @@
 const education = [
   {
     date: "2016 - 2018",
-    title: "Senior High School - STEM Strand",
-    place: "Academic Institution Name",
+    title: "Science, Technology, Engineering, and Mathematics (STEM)",
+    place: "Senior High School - Academic Strand",
   },
   {
     date: "2018 - 2022",
