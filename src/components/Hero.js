@@ -12,7 +12,7 @@ export default function Hero() {
             Hi, my name is
           </p>
           <h1 className="text-5xl md:text-6xl leading-[1.1] mb-12">
-            DENNIS CAYL
+            <span className="font-bold"> DENNIS CAYL</span>
             <br />
             <span className="hero-title-gradient">
               a Web Developer.
