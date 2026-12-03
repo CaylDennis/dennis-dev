@@ -1,27 +1,27 @@
 const projects = [
   {
-    title: "E-Commerce Dashboard Layout",
+    title: "E-Commerce Platform Development",
     description:
       "A functional UI container mockup featuring responsive grids and persistent state sidebar navigation elements.",
     tags: ["Liquid", "Sass", "JavaScript"],
     image: "/images/project1.jpg",
   },
   {
-    title: "Real Estate Website",
+    title: "Real Estate Websites",
     description:
       "A dynamic property listing platform featuring responsive layouts, property showcases, and intuitive navigation for browsing real estate listings.",
     tags: ["Laravel", "JavaScript", "Sass"],
     image: "/images/project2.jpg",
   },
   {
-    title: "Cleaning Business Website",
+    title: "Cleaning Business Websites",
     description:
       "A professional business website showcasing cleaning services, company information, and responsive layouts with clear service navigation.",
     tags: ["PHP", "Sass", "JavaScript"],
     image: "/images/project3.jpg",
   },
   {
-    title: "IT Industry Website",
+    title: "IT Industry Websites",
     description:
       "A modern corporate website featuring technology-focused content, responsive components, and streamlined navigation for IT services and solutions.",
     tags: ["Next.js", "React", "Tailwind CSS", "JavaScript"],
