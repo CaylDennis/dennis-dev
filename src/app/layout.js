@@ -1,4 +1,6 @@
 import "./globals.css";
+import "aos/dist/aos.css";
+import AOSProvider from "@/components/AOSProvider";
 
 export const metadata = {
   title: "Dennis.dev | Front-End Web Developer",
@@ -9,7 +11,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        <AOSProvider />
+        {children}
+      </body>
     </html>
   );
 }

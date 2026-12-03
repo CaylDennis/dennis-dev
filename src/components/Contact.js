@@ -43,7 +43,9 @@ export default function Contact() {
     <section id="contact" className="py-24 border-b border-sky-blue/10">
       <div className="max-w-[1200px] mx-auto px-8">
         <div className="max-w-[600px] mx-auto text-center">
-          <h2 className="text-4xl mb-12 text-center">
+          <h2 className="text-4xl mb-12 text-center"
+          data-aos="zoom-in-up"
+          >
             Get In <span className="text-sky-blue">Touch</span>
           </h2>
           <p className="text-text-muted mb-8">
@@ -102,6 +104,9 @@ export default function Contact() {
               type="submit"
               disabled={status === "sending"}
               className="mt-4 self-start py-3 px-8 rounded font-semibold bg-primary-blue text-text-main border border-primary-blue transition-all duration-300 hover:bg-transparent hover:border-sky-blue hover:text-sky-blue hover:shadow-[0_0_15px_rgba(56,189,248,0.3)] disabled:opacity-60 disabled:cursor-not-allowed"
+              data-aos="zoom-in"
+              ata-aos-offset="300"
+              data-aos-easing="ease-in-sine"
             >
               {status === "sending" ? "Sending..." : "Send Message"}
             </button>
